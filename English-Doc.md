@@ -321,7 +321,7 @@ AndroidSdk.UM_onEventValue("EnterGame", map, value);
 String level = "Level" + 5;//level ,start from which level
 AndroidSdk.UM_startLevel(level);
 ```
-* Track times for level failure
+* Track times for level failure
 ```java
 String level = "Level" + 5); //level ,which level is failed
 AndroidSdk.UM_failLevel(level);
