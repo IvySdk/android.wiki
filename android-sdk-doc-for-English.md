@@ -1,4 +1,4 @@
-## 1，1，Add risesdk.jar dependencies. Copy risesdk.jar file under the libs directory in demo to your project for reference. (As shown in the following figure)
+## 1,Add risesdk.jar dependencies. Copy risesdk.jar file under the libs directory in demo to your project for reference. (As shown in the following figure)
 ![](https://github.com/IvySdk/android/blob/master/capture/android_pic1.bmp)
 ## 2，If you use proguard to obfuscate Java code, you should add the following rules:
 ```java
