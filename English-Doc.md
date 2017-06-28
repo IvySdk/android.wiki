@@ -83,6 +83,12 @@
         AndroidSdk.onDestroy();
         super.onDestroy();
     }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        AndroidSdk.onActivityResult(requestCode, resultCode, data);
+        super.onActivityResult(requestCode, resultCode, data);
+    }
 ```
 ## 4，Ads-related API and Callback:
 * Full screen ads (also called as Interstitial): needs to configure the specific position for ads display. We have pre-defined the following positions:
