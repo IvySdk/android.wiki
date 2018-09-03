@@ -52,6 +52,7 @@
             }
         });
        AndroidSdk.onCreate(this, builder); 
+       AndroidSdk.registerAdEventListener(new AdEventListener());
     }
     
   @Override
